@@ -62,8 +62,10 @@ h1, h2, h3 { margin-top: 0; }
 
 .grid { display: grid; gap: 1rem; }
 .grid.three { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.stats { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
 .card, .stat-card, .callout, .table-wrap { border-radius: 16px; padding: 1rem; }
 .stat-card h2 { margin-bottom: .3rem; }
+.card p { overflow-wrap: break-word; }
 
 table { width: 100%; border-collapse: collapse; }
 th, td { text-align: left; padding: .6rem; border-bottom: 1px solid rgba(9, 32, 58, 0.12); }
